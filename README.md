@@ -79,3 +79,5 @@ npx tsx src/index.ts
 \`\`\`bash
 npx tsx src/view-tickets.ts
 \`\`\`
+---
+Built & maintained by **[Asani Tech](https://asanitech.tech)** — 24/7 AI Receptionists & Custom Business Workflow Automation.
